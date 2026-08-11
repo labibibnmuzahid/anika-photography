@@ -1,0 +1,12 @@
+# Netlify configuration — static site, no build step required.
+[build]
+  publish = "."
+
+# Pretty URLs: /galleries -> galleries.html etc. are handled by Netlify's
+# automatic asset optimization / clean-URL behaviour. Add explicit redirects
+# here later if you rename pages.
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

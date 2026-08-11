@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# editor / OS cruft
+*.swp
+Thumbs.db
+
+# node (only build.js uses node; no deps, but just in case)
+node_modules/
+
+# local temp
+contact-sheet.html
+*.log
